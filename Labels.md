@@ -1,18 +1,14 @@
 # Labels
 
-bug #fc2929
+bug ```#fc2929```
+dependencies ```#d4c5f9```
+duplicate ```#cccccc```
+invalid ```#cccccc```
+enhancement ```#84b6eb```
+feature ```#159818```
+mergeable ```#159818``
+help wanted ```#159818```
+in progress ```#fbca04```
 
-```html
-<h2>Example of code</h2>
-
-<pre>
-    <div class="container">
-        <div class="block two first">
-            <h2>Your title</h2>
-            <div class="wrap">
-            //Your content
-            </div>
-        </div>
-    </div>
-</pre>
-```
+# Links
+* https://robinpowered.com/blog/best-practice-system-for-organizing-and-tagging-github-issues/
