@@ -25,7 +25,7 @@
 * in progress ```#fbca04```
 * refactoring ```#fbca04```
 
-## SOMETHING ?
+## Action from user
 * need-rebase ```#c7def8```
 * need-refacto ```#c7def8```
 * need-second-validation ```#c7def8```
