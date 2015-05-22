@@ -8,7 +8,7 @@
 * on hold ```#cccccc```
 * enhancement ```#84b6eb```
 * optimization ```#84b6eb```
-* code-styling ```#84b6eb```
+* style ```#84b6eb```
 * feature ```#159818```
 * mergeable ```#159818``
 * help wanted ```#159818```
