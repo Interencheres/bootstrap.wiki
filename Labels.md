@@ -12,7 +12,7 @@
 * optimization ```#84b6eb```
 * style ```#84b6eb```
 * feature ```#159818```
-* mergeable ```#159818``
+* mergeable ```#159818```
 * help wanted ```#159818```
 * in progress ```#fbca04```
 * refactoring ```#fbca04```
