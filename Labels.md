@@ -16,16 +16,8 @@
 
 ## Priority
 * prio:low ```#84b6eb```
-* prio:hight ``````
+* prio:hight ```#fc2929```
 
-type:bug
-type:feature
-type:idea
-type:invalid
-type:support
-type:task
-
-info:feedback-needed
 ## Improvements
 * enhancement ```#84b6eb```
 * optimization ```#84b6eb```
