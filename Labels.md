@@ -8,9 +8,24 @@
 ## Status
 * duplicate ```#cccccc```
 * invalid ```#cccccc```
-* wontfix ```#cccccc```
 * on hold ```#cccccc```
+* rejected ```#cccccc```
 
+* in progress ```#fbca04```
+* refactoring ```#fbca04```
+
+## Priority
+* prio:low ```#84b6eb```
+* prio:hight ``````
+
+type:bug
+type:feature
+type:idea
+type:invalid
+type:support
+type:task
+
+info:feedback-needed
 ## Improvements
 * enhancement ```#84b6eb```
 * optimization ```#84b6eb```
@@ -21,9 +36,6 @@
 * mergeable ```#159818```
 * help wanted ```#159818```
 
-## Pending
-* in progress ```#fbca04```
-* refactoring ```#fbca04```
 
 ## Action from user
 * need-rebase ```#c7def8```
